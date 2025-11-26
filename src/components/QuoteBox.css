@@ -1,0 +1,94 @@
+.quote-box {
+  background: white;
+  border-radius: 15px;
+  padding: 40px 50px;
+  max-width: 600px;
+  width: 90%;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+}
+
+.quote-content {
+  margin-bottom: 30px;
+}
+
+.quote-text {
+  font-size: 1.5rem;
+  font-weight: 500;
+  line-height: 1.4;
+  text-align: center;
+  margin-bottom: 20px;
+  transition: color 0.5s ease;
+}
+
+.quote-author {
+  font-size: 1.1rem;
+  font-weight: 400;
+  text-align: right;
+  font-style: italic;
+  transition: color 0.5s ease;
+}
+
+.quote-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+}
+
+.new-quote-button {
+  padding: 12px 25px;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  flex-grow: 1;
+}
+
+.new-quote-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+  opacity: 0.9;
+}
+
+.copy-button {
+  padding: 12px 20px;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  font-size: 1.2rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.copy-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+  opacity: 0.9;
+}
+
+@media (max-width: 600px) {
+  .quote-box {
+    padding: 30px 25px;
+    margin: 20px;
+  }
+  
+  .quote-text {
+    font-size: 1.2rem;
+  }
+  
+  .quote-author {
+    font-size: 1rem;
+  }
+  
+  .quote-actions {
+    flex-direction: column;
+  }
+  
+  .new-quote-button, .copy-button {
+    width: 100%;
+  }
+}
